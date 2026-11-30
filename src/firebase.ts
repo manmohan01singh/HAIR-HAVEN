@@ -331,11 +331,11 @@ export const subscribeToClinicSettings = (callback: (settings: any) => void) => 
     } else {
       // Default initial settings
       const defaultSettings = {
-        announcementBanner: "🌟 Premium BioSapphire FUE Hair Restoration — Book now for up to 30% Off!",
-        isAnnouncementActive: true,
-        whatsappNumber: "+919876543210",
-        slotsAvailable: 3,
-        specialOffer: "Limited slots remaining for this week!"
+        announcementBanner: "",
+        isAnnouncementActive: false,
+        whatsappNumber: "+918899708659",
+        slotsAvailable: 0,
+        specialOffer: ""
       };
       setDoc(ref, defaultSettings);
       callback(defaultSettings);
